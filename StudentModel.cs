@@ -44,7 +44,7 @@ namespace Student
                 UpdateMarks(ref marks);
                 WriteLine("After reference value " + marks);
                 
-
+             // WriteLine("Roshni checking this for only commi8tting");
                 DisplayInfo();
                 
             }
